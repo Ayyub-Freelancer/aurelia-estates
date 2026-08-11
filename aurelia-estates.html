@@ -1,0 +1,1710 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AURELIA ESTATES | فراتر از ملک. فراتر از انتظار.</title>
+<meta name="description" content="AURELIA ESTATES — مجموعه املاک فوق‌لوکس بین‌المللی در امارات متحده عربی. ویلاهای خصوصی، عمارت‌ها، پنت‌هاوس‌ها و فرصت‌های سرمایه‌گذاری در دبی، ابوظبی و جزایر لوکس.">
+<meta name="keywords" content="املاک لوکس دبی, ویلا پالم جمیرا, پنت‌هاوس داون‌تاون, Emirates Hills, AURELIA ESTATES, luxury real estate Dubai">
+<meta name="author" content="AURELIA ESTATES">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="AURELIA ESTATES | فراتر از ملک. فراتر از انتظار.">
+<meta property="og:description" content="مجموعه‌ای منتخب از استثنایی‌ترین املاک امارات برای کسانی که معمولی بودن را نمی‌پذیرند.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fa_IR">
+<meta property="og:site_name" content="AURELIA ESTATES">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>A</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --obsidian: #0a0a0a;
+  --obsidian-soft: #111111;
+  --charcoal: #1a1a1a;
+  --champagne: #c9a962;
+  --champagne-light: #e8d5a3;
+  --champagne-dark: #a88b4a;
+  --ivory: #f7f4ef;
+  --ivory-soft: #ebe6dc;
+  --sand: #c4b8a5;
+  --gray: #8a8a8a;
+  --gray-dark: #3a3a3a;
+  --white: #ffffff;
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+  --ease: cubic-bezier(0.25, 0.1, 0.25, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --nav-h: 80px;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; font-size: 16px; }
+body {
+  font-family: var(--font-body);
+  background: var(--obsidian);
+  color: var(--ivory);
+  line-height: 1.6;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+img { max-width: 100%; height: auto; display: block; }
+a { color: inherit; text-decoration: none; }
+button, input, select, textarea { font-family: inherit; border: none; outline: none; background: none; color: inherit; }
+ul { list-style: none; }
+.container { width: 100%; max-width: 1400px; margin: 0 auto; padding: 0 40px; }
+@media (max-width: 768px) { .container { padding: 0 20px; } }
+
+/* ---------- NAVBAR ---------- */
+.navbar {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 1000;
+  height: var(--nav-h);
+  display: flex;
+  align-items: center;
+  transition: background 0.5s var(--ease), backdrop-filter 0.5s var(--ease), border-color 0.5s var(--ease);
+  border-bottom: 1px solid transparent;
+}
+.navbar.scrolled {
+  background: rgba(10, 10, 10, 0.85);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom-color: rgba(201, 169, 98, 0.12);
+}
+.navbar-inner {
+  width: 100%;
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 0 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+.logo {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  color: var(--ivory);
+  white-space: nowrap;
+  transition: color 0.3s;
+}
+.logo:hover { color: var(--champagne); }
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+.nav-links a {
+  font-size: 0.75rem;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ivory-soft);
+  opacity: 0.85;
+  transition: color 0.3s, opacity 0.3s;
+  position: relative;
+}
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  bottom: -4px; right: 0;
+  width: 0; height: 1px;
+  background: var(--champagne);
+  transition: width 0.35s var(--ease);
+}
+.nav-links a:hover { color: var(--champagne); opacity: 1; }
+.nav-links a:hover::after { width: 100%; left: 0; right: auto; }
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.lang-switch {
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  color: var(--gray);
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+.lang-switch span { cursor: pointer; transition: color 0.3s; }
+.lang-switch span.active, .lang-switch span:hover { color: var(--champagne); }
+.lang-switch .sep { opacity: 0.4; pointer-events: none; }
+.search-btn {
+  width: 36px; height: 36px;
+  display: flex; align-items: center; justify-content: center;
+  color: var(--ivory-soft);
+  cursor: pointer;
+  transition: color 0.3s;
+}
+.search-btn:hover { color: var(--champagne); }
+.search-btn svg { width: 18px; height: 18px; }
+.btn-nav {
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 12px 22px;
+  border: 1px solid rgba(201, 169, 98, 0.45);
+  color: var(--champagne);
+  transition: background 0.4s, color 0.4s, border-color 0.4s;
+  white-space: nowrap;
+}
+.btn-nav:hover {
+  background: var(--champagne);
+  color: var(--obsidian);
+  border-color: var(--champagne);
+}
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 6px;
+  cursor: pointer;
+  padding: 8px;
+  z-index: 1001;
+}
+.hamburger span {
+  display: block;
+  width: 24px; height: 1.5px;
+  background: var(--ivory);
+  transition: transform 0.35s, opacity 0.35s;
+}
+.hamburger.active span:nth-child(1) { transform: translateY(7.5px) rotate(45deg); }
+.hamburger.active span:nth-child(2) { opacity: 0; }
+.hamburger.active span:nth-child(3) { transform: translateY(-7.5px) rotate(-45deg); }
+
+.mobile-menu {
+  position: fixed;
+  inset: 0;
+  background: rgba(10, 10, 10, 0.98);
+  z-index: 999;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.4s, visibility 0.4s;
+}
+.mobile-menu.open { opacity: 1; visibility: visible; }
+.mobile-menu a {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  letter-spacing: 0.12em;
+  color: var(--ivory);
+  transition: color 0.3s;
+}
+.mobile-menu a:hover { color: var(--champagne); }
+
+/* ---------- HERO ---------- */
+.hero {
+  position: relative;
+  height: 100vh;
+  min-height: 700px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to bottom, rgba(10,10,10,0.35) 0%, rgba(10,10,10,0.15) 40%, rgba(10,10,10,0.75) 100%),
+    url('https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=2400&q=85') center/cover no-repeat;
+  transform: scale(1.05);
+  will-change: transform;
+  transition: transform 0.1s linear;
+}
+.hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  padding: 0 24px;
+  max-width: 900px;
+}
+.hero-brand {
+  font-family: var(--font-display);
+  font-size: clamp(0.85rem, 1.5vw, 1rem);
+  letter-spacing: 0.35em;
+  color: var(--champagne);
+  margin-bottom: 28px;
+  opacity: 0;
+  animation: fadeUp 1.2s var(--ease-out) 0.3s forwards;
+}
+.hero-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.8rem, 7vw, 5.5rem);
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: 0.02em;
+  color: var(--ivory);
+  margin-bottom: 28px;
+  opacity: 0;
+  animation: fadeUp 1.2s var(--ease-out) 0.55s forwards;
+}
+.hero-title span { display: block; }
+.hero-text {
+  font-size: clamp(0.95rem, 1.5vw, 1.1rem);
+  font-weight: 300;
+  color: var(--ivory-soft);
+  max-width: 520px;
+  margin: 0 auto 40px;
+  line-height: 1.8;
+  opacity: 0;
+  animation: fadeUp 1.2s var(--ease-out) 0.8s forwards;
+}
+.hero-ctas {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+  opacity: 0;
+  animation: fadeUp 1.2s var(--ease-out) 1.05s forwards;
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px 36px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  transition: all 0.4s var(--ease);
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+.btn-primary {
+  background: var(--champagne);
+  color: var(--obsidian);
+  border: 1px solid var(--champagne);
+}
+.btn-primary:hover {
+  background: var(--champagne-light);
+  border-color: var(--champagne-light);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 40px rgba(201, 169, 98, 0.25);
+}
+.btn-outline {
+  background: transparent;
+  color: var(--ivory);
+  border: 1px solid rgba(247, 244, 239, 0.35);
+}
+.btn-outline:hover {
+  border-color: var(--champagne);
+  color: var(--champagne);
+  transform: translateY(-2px);
+}
+.scroll-indicator {
+  position: absolute;
+  bottom: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  opacity: 0;
+  animation: fadeUp 1s var(--ease-out) 1.5s forwards;
+  cursor: pointer;
+  z-index: 2;
+}
+.scroll-indicator span {
+  font-size: 0.65rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gray);
+}
+.scroll-line {
+  width: 1px;
+  height: 48px;
+  background: linear-gradient(to bottom, var(--champagne), transparent);
+  animation: scrollPulse 2s ease-in-out infinite;
+}
+@keyframes scrollPulse {
+  0%, 100% { opacity: 0.4; transform: scaleY(0.7); }
+  50% { opacity: 1; transform: scaleY(1); }
+}
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ---------- SECTIONS COMMON ---------- */
+.section {
+  padding: 120px 0;
+  position: relative;
+}
+.section-label {
+  font-size: 0.7rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--champagne);
+  margin-bottom: 16px;
+  display: block;
+}
+.section-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.2rem, 4.5vw, 3.6rem);
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: 0.02em;
+  color: var(--ivory);
+  margin-bottom: 20px;
+}
+.section-subtitle {
+  font-size: 1rem;
+  font-weight: 300;
+  color: var(--gray);
+  max-width: 520px;
+  line-height: 1.7;
+}
+.section-header {
+  margin-bottom: 64px;
+  text-align: center;
+}
+.section-header .section-subtitle { margin: 0 auto; }
+
+/* ---------- COLLECTION ---------- */
+.collection { background: var(--obsidian); }
+.properties-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+@media (max-width: 1100px) { .properties-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 700px) { .properties-grid { grid-template-columns: 1fr; } }
+.property-card {
+  position: relative;
+  overflow: hidden;
+  background: var(--charcoal);
+  cursor: pointer;
+  group: true;
+}
+.property-card-img {
+  position: relative;
+  aspect-ratio: 3/4;
+  overflow: hidden;
+}
+.property-card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 1.2s var(--ease-out);
+}
+.property-card:hover .property-card-img img { transform: scale(1.08); }
+.property-card-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(10,10,10,0.92) 0%, rgba(10,10,10,0.2) 50%, transparent 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 32px 28px;
+  transition: background 0.5s;
+}
+.property-card:hover .property-card-overlay {
+  background: linear-gradient(to top, rgba(10,10,10,0.95) 0%, rgba(10,10,10,0.4) 55%, transparent 100%);
+}
+.property-name {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  margin-bottom: 6px;
+  transition: color 0.3s;
+}
+.property-card:hover .property-name { color: var(--champagne); }
+.property-loc {
+  font-size: 0.8rem;
+  color: var(--sand);
+  letter-spacing: 0.06em;
+  margin-bottom: 18px;
+}
+.property-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+  font-size: 0.75rem;
+  color: var(--gray);
+  margin-bottom: 16px;
+  opacity: 0;
+  transform: translateY(12px);
+  transition: opacity 0.45s, transform 0.45s;
+}
+.property-card:hover .property-meta { opacity: 1; transform: translateY(0); }
+.property-price {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  color: var(--champagne);
+  letter-spacing: 0.04em;
+  margin-bottom: 18px;
+  opacity: 0;
+  transform: translateY(12px);
+  transition: opacity 0.45s 0.08s, transform 0.45s 0.08s;
+}
+.property-card:hover .property-price { opacity: 1; transform: translateY(0); }
+.property-link {
+  font-size: 0.7rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ivory);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  opacity: 0;
+  transform: translateY(12px);
+  transition: opacity 0.45s 0.12s, transform 0.45s 0.12s, color 0.3s;
+}
+.property-card:hover .property-link { opacity: 1; transform: translateY(0); }
+.property-link:hover { color: var(--champagne); }
+.property-link::after {
+  content: '';
+  display: block;
+  width: 24px; height: 1px;
+  background: currentColor;
+  transition: width 0.3s;
+}
+.property-link:hover::after { width: 36px; }
+.gold-line {
+  position: absolute;
+  bottom: 0; right: 0;
+  width: 0; height: 2px;
+  background: var(--champagne);
+  transition: width 0.6s var(--ease-out);
+}
+.property-card:hover .gold-line { width: 100%; left: 0; right: auto; }
+
+/* ---------- SEARCH ---------- */
+.search-section {
+  background: var(--obsidian-soft);
+  border-top: 1px solid rgba(201, 169, 98, 0.08);
+  border-bottom: 1px solid rgba(201, 169, 98, 0.08);
+}
+.search-box {
+  max-width: 1000px;
+  margin: 0 auto;
+  background: var(--charcoal);
+  border: 1px solid rgba(201, 169, 98, 0.15);
+  padding: 48px 40px;
+}
+.search-filters {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-bottom: 28px;
+}
+@media (max-width: 900px) { .search-filters { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 500px) { .search-filters { grid-template-columns: 1fr; } }
+.filter-group label {
+  display: block;
+  font-size: 0.65rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--gray);
+  margin-bottom: 10px;
+}
+.filter-group select,
+.filter-group input {
+  width: 100%;
+  padding: 14px 16px;
+  background: var(--obsidian);
+  border: 1px solid rgba(255,255,255,0.08);
+  color: var(--ivory);
+  font-size: 0.9rem;
+  transition: border-color 0.3s;
+  appearance: none;
+  cursor: pointer;
+}
+.filter-group select:focus,
+.filter-group input:focus {
+  border-color: rgba(201, 169, 98, 0.5);
+}
+.filter-group select {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='%23c9a962' d='M1 1l5 5 5-5'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: left 16px center;
+  padding-left: 36px;
+}
+.search-submit {
+  width: 100%;
+  padding: 18px;
+  background: var(--champagne);
+  color: var(--obsidian);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background 0.35s, transform 0.3s;
+}
+.search-submit:hover {
+  background: var(--champagne-light);
+  transform: translateY(-2px);
+}
+
+/* ---------- DESTINATIONS ---------- */
+.destinations { background: var(--obsidian); }
+.dest-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+@media (max-width: 1100px) { .dest-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .dest-grid { grid-template-columns: 1fr; } }
+.dest-card {
+  position: relative;
+  aspect-ratio: 3/4;
+  overflow: hidden;
+  cursor: pointer;
+}
+.dest-card img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  transition: transform 1.4s var(--ease-out);
+}
+.dest-card:hover img { transform: scale(1.1); }
+.dest-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(10,10,10,0.9) 0%, rgba(10,10,10,0.25) 50%, transparent 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 28px 24px;
+}
+.dest-name {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  letter-spacing: 0.06em;
+  margin-bottom: 8px;
+  transition: color 0.3s;
+}
+.dest-card:hover .dest-name { color: var(--champagne); }
+.dest-desc {
+  font-size: 0.8rem;
+  color: var(--sand);
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 0.45s, transform 0.45s;
+  line-height: 1.5;
+}
+.dest-card:hover .dest-desc { opacity: 1; transform: translateY(0); }
+
+/* ---------- VILLAS FULL ---------- */
+.villas-full {
+  position: relative;
+  min-height: 85vh;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+.villas-full-bg {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to left, rgba(10,10,10,0.85) 0%, rgba(10,10,10,0.4) 50%, rgba(10,10,10,0.2) 100%),
+    url('https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=2400&q=85') center/cover no-repeat;
+}
+.villas-full-content {
+  position: relative;
+  z-index: 2;
+  max-width: 560px;
+  padding: 80px 40px;
+  margin-right: auto;
+  margin-left: 8%;
+}
+.villas-full .section-title { margin-bottom: 24px; }
+.villas-full p {
+  font-size: 1.05rem;
+  font-weight: 300;
+  color: var(--ivory-soft);
+  line-height: 1.8;
+  margin-bottom: 36px;
+}
+
+/* ---------- PENTHOUSES ---------- */
+.penthouses {
+  background: var(--obsidian-soft);
+  overflow: hidden;
+}
+.pent-layout {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 60px;
+  align-items: center;
+}
+@media (max-width: 900px) {
+  .pent-layout { grid-template-columns: 1fr; gap: 40px; }
+}
+.pent-images {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+.pent-images img {
+  width: 100%;
+  aspect-ratio: 4/3;
+  object-fit: cover;
+  transition: transform 0.8s var(--ease-out);
+}
+.pent-images img:first-child {
+  grid-column: 1 / -1;
+  aspect-ratio: 16/9;
+}
+.pent-images img:hover { transform: scale(1.03); }
+.pent-content .section-title { margin-bottom: 24px; }
+.pent-content p {
+  font-size: 1.05rem;
+  font-weight: 300;
+  color: var(--gray);
+  line-height: 1.8;
+  margin-bottom: 36px;
+}
+
+/* ---------- INVESTMENT ---------- */
+.investment {
+  background: var(--obsidian);
+  border-top: 1px solid rgba(201, 169, 98, 0.08);
+}
+.stats-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 32px;
+  margin: 64px 0 48px;
+  text-align: center;
+}
+@media (max-width: 800px) { .stats-row { grid-template-columns: 1fr 1fr; } }
+.stat-item { padding: 24px 12px; }
+.stat-number {
+  font-family: var(--font-display);
+  font-size: clamp(2.2rem, 4vw, 3.2rem);
+  color: var(--champagne);
+  letter-spacing: 0.02em;
+  margin-bottom: 8px;
+  line-height: 1;
+}
+.stat-label {
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  color: var(--gray);
+  text-transform: uppercase;
+}
+.investment-text {
+  text-align: center;
+  max-width: 640px;
+  margin: 0 auto 48px;
+  font-size: 1.05rem;
+  font-weight: 300;
+  color: var(--gray);
+  line-height: 1.8;
+}
+.investment .btn { display: block; width: fit-content; margin: 0 auto; }
+
+/* ---------- LIFESTYLE ---------- */
+.lifestyle {
+  background: var(--obsidian-soft);
+  overflow: hidden;
+}
+.lifestyle-gallery {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: auto auto;
+  gap: 12px;
+  margin-top: 48px;
+}
+@media (max-width: 900px) { .lifestyle-gallery { grid-template-columns: 1fr 1fr; } }
+.lifestyle-gallery img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  transition: transform 0.9s var(--ease-out), filter 0.5s;
+  filter: brightness(0.85);
+}
+.lifestyle-gallery img:hover {
+  transform: scale(1.04);
+  filter: brightness(1);
+}
+.lifestyle-gallery img:nth-child(1) { grid-row: span 2; aspect-ratio: auto; height: 100%; }
+.lifestyle-gallery img:nth-child(6) { grid-column: span 2; aspect-ratio: 2/1; }
+
+/* ---------- BRANDED ---------- */
+.branded { background: var(--obsidian); }
+.branded-scroll {
+  display: flex;
+  gap: 24px;
+  overflow-x: auto;
+  padding-bottom: 24px;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  scrollbar-color: var(--champagne) transparent;
+}
+.branded-scroll::-webkit-scrollbar { height: 3px; }
+.branded-scroll::-webkit-scrollbar-thumb { background: var(--champagne); }
+.branded-item {
+  flex: 0 0 320px;
+  scroll-snap-align: start;
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+}
+.branded-item img {
+  width: 100%;
+  aspect-ratio: 3/4;
+  object-fit: cover;
+  transition: transform 1s var(--ease-out);
+}
+.branded-item:hover img { transform: scale(1.06); }
+.branded-label {
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  padding: 24px;
+  background: linear-gradient(transparent, rgba(10,10,10,0.9));
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  letter-spacing: 0.06em;
+}
+
+/* ---------- ABOUT ---------- */
+.about {
+  background: var(--obsidian);
+  border-top: 1px solid rgba(201, 169, 98, 0.1);
+}
+.about-content {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
+.about-content p {
+  font-size: 1.1rem;
+  font-weight: 300;
+  color: var(--gray);
+  line-height: 1.85;
+  margin-bottom: 56px;
+}
+.pillars {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+@media (max-width: 700px) { .pillars { grid-template-columns: 1fr; gap: 32px; } }
+.pillar {
+  text-align: center;
+  padding: 32px 20px;
+  border: 1px solid rgba(201, 169, 98, 0.12);
+  transition: border-color 0.4s, background 0.4s;
+}
+.pillar:hover {
+  border-color: rgba(201, 169, 98, 0.35);
+  background: rgba(201, 169, 98, 0.03);
+}
+.pillar-title {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  letter-spacing: 0.15em;
+  color: var(--champagne);
+  margin-bottom: 12px;
+}
+.pillar-desc {
+  font-size: 0.9rem;
+  color: var(--gray);
+  letter-spacing: 0.04em;
+}
+
+/* ---------- JOURNEY ---------- */
+.journey { background: var(--obsidian-soft); }
+.timeline {
+  max-width: 900px;
+  margin: 0 auto;
+  position: relative;
+}
+.timeline::before {
+  content: '';
+  position: absolute;
+  top: 0; bottom: 0;
+  right: 28px;
+  width: 1px;
+  background: linear-gradient(to bottom, var(--champagne), rgba(201,169,98,0.15));
+}
+@media (min-width: 700px) {
+  .timeline::before { right: 50%; transform: translateX(50%); }
+}
+.timeline-item {
+  display: grid;
+  grid-template-columns: 56px 1fr;
+  gap: 24px;
+  margin-bottom: 48px;
+  position: relative;
+}
+@media (min-width: 700px) {
+  .timeline-item {
+    grid-template-columns: 1fr 56px 1fr;
+    gap: 0;
+  }
+  .timeline-item:nth-child(even) .timeline-content { grid-column: 1; text-align: left; padding-left: 0; padding-right: 40px; }
+  .timeline-item:nth-child(odd) .timeline-content { grid-column: 3; text-align: right; padding-right: 0; padding-left: 40px; }
+  .timeline-item:nth-child(even) .timeline-num { grid-column: 2; }
+  .timeline-item:nth-child(odd) .timeline-num { grid-column: 2; }
+}
+.timeline-num {
+  width: 56px; height: 56px;
+  border: 1px solid rgba(201, 169, 98, 0.4);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-size: 0.9rem;
+  color: var(--champagne);
+  background: var(--obsidian);
+  position: relative;
+  z-index: 1;
+  flex-shrink: 0;
+}
+.timeline-content h4 {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  letter-spacing: 0.1em;
+  color: var(--ivory);
+  margin-bottom: 8px;
+}
+.timeline-content p {
+  font-size: 0.9rem;
+  color: var(--gray);
+  line-height: 1.7;
+}
+
+/* ---------- CONTACT ---------- */
+.contact {
+  background: var(--obsidian);
+  border-top: 1px solid rgba(201, 169, 98, 0.1);
+}
+.contact-header {
+  text-align: center;
+  margin-bottom: 56px;
+}
+.contact-form {
+  max-width: 720px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+@media (max-width: 600px) { .contact-form { grid-template-columns: 1fr; } }
+.form-group { display: flex; flex-direction: column; gap: 8px; }
+.form-group.full { grid-column: 1 / -1; }
+.form-group label {
+  font-size: 0.65rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--gray);
+}
+.form-group input,
+.form-group select,
+.form-group textarea {
+  padding: 16px 18px;
+  background: var(--charcoal);
+  border: 1px solid rgba(255,255,255,0.08);
+  color: var(--ivory);
+  font-size: 0.95rem;
+  transition: border-color 0.3s;
+}
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: rgba(201, 169, 98, 0.5);
+}
+.form-group textarea { min-height: 120px; resize: vertical; }
+.form-group select {
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='%23c9a962' d='M1 1l5 5 5-5'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: left 16px center;
+  padding-left: 36px;
+  cursor: pointer;
+}
+.contact-form .btn {
+  grid-column: 1 / -1;
+  margin-top: 12px;
+  width: 100%;
+  padding: 20px;
+}
+
+/* ---------- FOOTER ---------- */
+.footer {
+  background: #050505;
+  border-top: 1px solid rgba(201, 169, 98, 0.1);
+  padding: 80px 0 40px;
+}
+.footer-top {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 48px;
+  margin-bottom: 64px;
+}
+@media (max-width: 800px) {
+  .footer-top { grid-template-columns: 1fr; gap: 36px; }
+}
+.footer-brand {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  letter-spacing: 0.18em;
+  margin-bottom: 16px;
+}
+.footer-tagline {
+  font-size: 0.9rem;
+  color: var(--gray);
+  font-style: italic;
+  font-family: var(--font-display);
+  margin-bottom: 28px;
+}
+.footer-social {
+  display: flex;
+  gap: 20px;
+}
+.footer-social a {
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  color: var(--gray);
+  transition: color 0.3s;
+}
+.footer-social a:hover { color: var(--champagne); }
+.footer-col h5 {
+  font-size: 0.7rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--champagne);
+  margin-bottom: 20px;
+}
+.footer-col a {
+  display: block;
+  font-size: 0.9rem;
+  color: var(--gray);
+  margin-bottom: 12px;
+  transition: color 0.3s;
+}
+.footer-col a:hover { color: var(--ivory); }
+.footer-bottom {
+  padding-top: 32px;
+  border-top: 1px solid rgba(255,255,255,0.06);
+  text-align: center;
+  font-size: 0.75rem;
+  color: var(--gray-dark);
+  letter-spacing: 0.08em;
+}
+
+/* ---------- REVEAL ANIMATIONS ---------- */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.9s var(--ease-out), transform 0.9s var(--ease-out);
+}
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+.reveal-delay-1 { transition-delay: 0.1s; }
+.reveal-delay-2 { transition-delay: 0.2s; }
+.reveal-delay-3 { transition-delay: 0.3s; }
+
+/* ---------- RESPONSIVE NAV ---------- */
+@media (max-width: 1100px) {
+  .nav-links { display: none; }
+  .hamburger { display: flex; }
+  .navbar-inner { padding: 0 24px; }
+  .btn-nav { display: none; }
+}
+@media (max-width: 600px) {
+  .hero { min-height: 100svh; }
+  .section { padding: 80px 0; }
+  .villas-full-content { margin-left: 0; padding: 60px 24px; }
+  .search-box { padding: 32px 20px; }
+}
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="navbar-inner">
+    <a href="#hero" class="logo">AURELIA ESTATES</a>
+    <div class="nav-links">
+      <a href="#collection">املاک</a>
+      <a href="#villas">ویلاها</a>
+      <a href="#penthouses">پنت‌هاوس‌ها</a>
+      <a href="#destinations">مناطق</a>
+      <a href="#investment">سرمایه‌گذاری</a>
+      <a href="#about">درباره ما</a>
+      <a href="#contact">تماس</a>
+    </div>
+    <div class="nav-right">
+      <div class="lang-switch">
+        <span class="active">EN</span>
+        <span class="sep">|</span>
+        <span>AR</span>
+      </div>
+      <button class="search-btn" aria-label="جستجو" onclick="document.getElementById('search').scrollIntoView({behavior:'smooth'})">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3-3"/></svg>
+      </button>
+      <a href="#contact" class="btn-nav">مشاوره خصوصی</a>
+      <div class="hamburger" id="hamburger" aria-label="منو">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#collection" onclick="closeMenu()">املاک</a>
+  <a href="#villas" onclick="closeMenu()">ویلاها</a>
+  <a href="#penthouses" onclick="closeMenu()">پنت‌هاوس‌ها</a>
+  <a href="#destinations" onclick="closeMenu()">مناطق</a>
+  <a href="#investment" onclick="closeMenu()">سرمایه‌گذاری</a>
+  <a href="#about" onclick="closeMenu()">درباره ما</a>
+  <a href="#contact" onclick="closeMenu()">تماس</a>
+  <a href="#contact" class="btn btn-primary" style="margin-top:20px" onclick="closeMenu()">مشاوره خصوصی</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero-bg" id="heroBg"></div>
+  <div class="hero-content">
+    <div class="hero-brand">AURELIA ESTATES</div>
+    <h1 class="hero-title">
+      <span>فراتر از ملک.</span>
+      <span>فراتر از انتظار.</span>
+    </h1>
+    <p class="hero-text">مجموعه‌ای منتخب از استثنایی‌ترین املاک امارات برای کسانی که معمولی بودن را نمی‌پذیرند.</p>
+    <div class="hero-ctas">
+      <a href="#collection" class="btn btn-primary">مشاهده املاک</a>
+      <a href="#contact" class="btn btn-outline">مشاوره خصوصی</a>
+    </div>
+  </div>
+  <div class="scroll-indicator" onclick="document.getElementById('collection').scrollIntoView({behavior:'smooth'})">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- COLLECTION -->
+<section class="section collection" id="collection">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-label">THE AURELIA COLLECTION</span>
+      <h2 class="section-title">منتخبی از استثنایی‌ترین آدرس‌های امارات</h2>
+      <p class="section-subtitle">املاکی که معماری، موقعیت و انحصار را در بالاترین سطح تعریف می‌کنند.</p>
+    </div>
+    <div class="properties-grid">
+      <article class="property-card reveal reveal-delay-1">
+        <div class="property-card-img">
+          <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=900&q=80" alt="AURELIA PALM RESIDENCE" loading="lazy">
+          <div class="property-card-overlay">
+            <h3 class="property-name">AURELIA PALM RESIDENCE</h3>
+            <p class="property-loc">Palm Jumeirah, Dubai</p>
+            <div class="property-meta">
+              <span>۷ اتاق خواب</span>
+              <span>۹ حمام</span>
+              <span>۱۲٬۸۰۰ فوت مربع</span>
+            </div>
+            <div class="property-price">AED 78,000,000</div>
+            <a href="#contact" class="property-link">مشاهده ملک</a>
+          </div>
+          <div class="gold-line"></div>
+        </div>
+      </article>
+      <article class="property-card reveal reveal-delay-2">
+        <div class="property-card-img">
+          <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80" alt="SKYLINE ROYAL PENTHOUSE" loading="lazy">
+          <div class="property-card-overlay">
+            <h3 class="property-name">SKYLINE ROYAL PENTHOUSE</h3>
+            <p class="property-loc">Downtown Dubai</p>
+            <div class="property-meta">
+              <span>۵ اتاق خواب</span>
+              <span>۷ حمام</span>
+              <span>۸٬۴۰۰ فوت مربع</span>
+            </div>
+            <div class="property-price">AED 52,000,000</div>
+            <a href="#contact" class="property-link">مشاهده ملک</a>
+          </div>
+          <div class="gold-line"></div>
+        </div>
+      </article>
+      <article class="property-card reveal reveal-delay-3">
+        <div class="property-card-img">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80" alt="EMIRATES HILLS PRIVATE ESTATE" loading="lazy">
+          <div class="property-card-overlay">
+            <h3 class="property-name">EMIRATES HILLS PRIVATE ESTATE</h3>
+            <p class="property-loc">Emirates Hills, Dubai</p>
+            <div class="property-meta">
+              <span>۸ اتاق خواب</span>
+              <span>۱۱ حمام</span>
+              <span>۱۸٬۵۰۰ فوت مربع</span>
+            </div>
+            <div class="property-price">AED 95,000,000</div>
+            <a href="#contact" class="property-link">مشاهده ملک</a>
+          </div>
+          <div class="gold-line"></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- SEARCH -->
+<section class="section search-section" id="search">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-label">PRIVATE SEARCH</span>
+      <h2 class="section-title">آدرس خصوصی خود را پیدا کنید</h2>
+    </div>
+    <div class="search-box reveal">
+      <div class="search-filters">
+        <div class="filter-group">
+          <label>منطقه</label>
+          <select>
+            <option value="">همه مناطق</option>
+            <option>Palm Jumeirah</option>
+            <option>Emirates Hills</option>
+            <option>Downtown Dubai</option>
+            <option>Dubai Marina</option>
+            <option>Dubai Hills</option>
+            <option>Jumeirah</option>
+            <option>Saadiyat Island</option>
+            <option>Yas Island</option>
+            <option>Arabian Ranches</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label>نوع ملک</label>
+          <select>
+            <option value="">همه انواع</option>
+            <option>ویلا</option>
+            <option>عمارت</option>
+            <option>پنت‌هاوس</option>
+            <option>آپارتمان</option>
+            <option>اقامتگاه برندشده</option>
+            <option>ملک ساحلی</option>
+            <option>Estate خصوصی</option>
+            <option>ملک سرمایه‌گذاری</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label>تعداد اتاق خواب</label>
+          <select>
+            <option value="">هر تعداد</option>
+            <option>۳+</option>
+            <option>۴+</option>
+            <option>۵+</option>
+            <option>۶+</option>
+            <option>۷+</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label>محدوده قیمت</label>
+          <select>
+            <option value="">هر قیمت</option>
+            <option>تا AED 20M</option>
+            <option>AED 20M – 50M</option>
+            <option>AED 50M – 100M</option>
+            <option>بالای AED 100M</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label>متراژ</label>
+          <select>
+            <option value="">هر متراژ</option>
+            <option>تا ۵٬۰۰۰ فوت</option>
+            <option>۵٬۰۰۰ – ۱۰٬۰۰۰</option>
+            <option>۱۰٬۰۰۰ – ۲۰٬۰۰۰</option>
+            <option>بالای ۲۰٬۰۰۰</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label>سبک زندگی</label>
+          <select>
+            <option value="">همه</option>
+            <option>ساحلی</option>
+            <option>شهری</option>
+            <option>گلف</option>
+            <option>خصوصی و محصور</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label>وضعیت ملک</label>
+          <select>
+            <option value="">همه</option>
+            <option>آماده سکونت</option>
+            <option>در حال ساخت</option>
+            <option>آف‌پلن</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label>&nbsp;</label>
+          <button class="search-submit" type="button" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">جستجوی املاک</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DESTINATIONS -->
+<section class="section destinations" id="destinations">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-label">DESTINATIONS OF DISTINCTION</span>
+      <h2 class="section-title">برترین آدرس‌های امارات را کشف کنید</h2>
+    </div>
+    <div class="dest-grid">
+      <div class="dest-card reveal">
+        <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=700&q=80" alt="Palm Jumeirah" loading="lazy">
+        <div class="dest-overlay">
+          <h3 class="dest-name">Palm Jumeirah</h3>
+          <p class="dest-desc">جزیره مصنوعی نمادین با ویلاهای ساحلی و پنت‌هاوس‌های اقیانوسی</p>
+        </div>
+      </div>
+      <div class="dest-card reveal reveal-delay-1">
+        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=700&q=80" alt="Emirates Hills" loading="lazy">
+        <div class="dest-overlay">
+          <h3 class="dest-name">Emirates Hills</h3>
+          <p class="dest-desc">محله‌ای خصوصی و محصور با عمارت‌های بزرگ و حریم کامل</p>
+        </div>
+      </div>
+      <div class="dest-card reveal reveal-delay-2">
+        <img src="https://images.unsplash.com/photo-1518684079-3c830dcef090?auto=format&fit=crop&w=700&q=80" alt="Downtown Dubai" loading="lazy">
+        <div class="dest-overlay">
+          <h3 class="dest-name">Downtown Dubai</h3>
+          <p class="dest-desc">قلب تپنده شهر با برج‌های نمادین و پنت‌هاوس‌های آسمانی</p>
+        </div>
+      </div>
+      <div class="dest-card reveal reveal-delay-3">
+        <img src="https://images.unsplash.com/photo-1582672060674-bc2bd808a8b5?auto=format&fit=crop&w=700&q=80" alt="Dubai Marina" loading="lazy">
+        <div class="dest-overlay">
+          <h3 class="dest-name">Dubai Marina</h3>
+          <p class="dest-desc">زندگی در کنار آب با اسکای‌لاین مدرن و امکانات جهانی</p>
+        </div>
+      </div>
+      <div class="dest-card reveal">
+        <img src="https://images.unsplash.com/photo-1600607687644-c7171b42498b?auto=format&fit=crop&w=700&q=80" alt="Dubai Hills" loading="lazy">
+        <div class="dest-overlay">
+          <h3 class="dest-name">Dubai Hills</h3>
+          <p class="dest-desc">مجتمع‌های سبز و خانوادگی با ویلاهای لوکس و چشم‌انداز گلف</p>
+        </div>
+      </div>
+      <div class="dest-card reveal reveal-delay-1">
+        <img src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&w=700&q=80" alt="Jumeirah" loading="lazy">
+        <div class="dest-overlay">
+          <h3 class="dest-name">Jumeirah</h3>
+          <p class="dest-desc">ساحل کلاسیک دبی با خانه‌های سنتی لوکس و ویلاهای مدرن</p>
+        </div>
+      </div>
+      <div class="dest-card reveal reveal-delay-2">
+        <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=700&q=80" alt="Saadiyat Island" loading="lazy">
+        <div class="dest-overlay">
+          <h3 class="dest-name">Saadiyat Island</h3>
+          <p class="dest-desc">جزیره فرهنگی ابوظبی با سواحل خصوصی و اقامتگاه‌های برندشده</p>
+        </div>
+      </div>
+      <div class="dest-card reveal reveal-delay-3">
+        <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=700&q=80" alt="Yas Island" loading="lazy">
+        <div class="dest-overlay">
+          <h3 class="dest-name">Yas Island</h3>
+          <p class="dest-desc">جزیره سرگرمی و لوکس با پروژه‌های Ultra-Prime و ساحلی</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VILLAS -->
+<section class="villas-full" id="villas">
+  <div class="villas-full-bg"></div>
+  <div class="villas-full-content reveal">
+    <span class="section-label">ULTRA-LUXURY VILLAS</span>
+    <h2 class="section-title">خانه‌ای بدون مصالحه</h2>
+    <p>معماری، حریم خصوصی، طراحی و چشم‌انداز در یک اقامتگاه استثنایی به یکدیگر می‌رسند. ویلاهایی که برای زندگی در بالاترین سطح طراحی شده‌اند.</p>
+    <a href="#contact" class="btn btn-primary">کشف اقامتگاه</a>
+  </div>
+</section>
+
+<!-- PENTHOUSES -->
+<section class="section penthouses" id="penthouses">
+  <div class="container">
+    <div class="pent-layout">
+      <div class="pent-content reveal">
+        <span class="section-label">PENTHOUSES</span>
+        <h2 class="section-title">زندگی در بالاترین سطح</h2>
+        <p>وقتی خانه شما بالاتر از شهر قرار دارد، زندگی نیز معنای متفاوتی پیدا می‌کند. پنت‌هاوس‌هایی با تراس‌های خصوصی، استخر و چشم‌انداز بی‌رقیب به Burj Khalifa و خلیج فارس.</p>
+        <a href="#contact" class="btn btn-outline">مشاهده پنت‌هاوس‌ها</a>
+      </div>
+      <div class="pent-images reveal reveal-delay-1">
+        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=80" alt="پنت‌هاوس مشرف به Burj Khalifa" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=600&q=80" alt="تراس خصوصی" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=600&q=80" alt="فضای داخلی فوق‌لوکس" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INVESTMENT -->
+<section class="section investment" id="investment">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-label">PRIVATE WEALTH</span>
+      <h2 class="section-title">سرمایه‌گذاری در آینده امارات</h2>
+    </div>
+    <p class="investment-text reveal">AURELIA ESTATES فرصت‌های منتخب املاک امارات را برای سرمایه‌گذاران و خریداران بین‌المللی ارائه می‌کند — با تمرکز بر بازده، انحصار و پایداری بلندمدت.</p>
+    <div class="stats-row">
+      <div class="stat-item reveal">
+        <div class="stat-number" data-target="2.4">0</div>
+        <div class="stat-label">AED میلیارد+ ارزش املاک</div>
+      </div>
+      <div class="stat-item reveal reveal-delay-1">
+        <div class="stat-number" data-target="120">0</div>
+        <div class="stat-label">اقامتگاه منتخب</div>
+      </div>
+      <div class="stat-item reveal reveal-delay-2">
+        <div class="stat-number" data-target="18">0</div>
+        <div class="stat-label">مقصد ممتاز</div>
+      </div>
+      <div class="stat-item reveal reveal-delay-3">
+        <div class="stat-number" data-target="97">0</div>
+        <div class="stat-label">٪ رضایت مشتری</div>
+      </div>
+    </div>
+    <a href="#contact" class="btn btn-primary reveal">مشاوره سرمایه‌گذاری خصوصی</a>
+  </div>
+</section>
+
+<!-- LIFESTYLE -->
+<section class="section lifestyle" id="lifestyle">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-label">LIFESTYLE</span>
+      <h2 class="section-title">در سطحی متفاوت زندگی کنید</h2>
+      <p class="section-subtitle">خانه فقط یک مکان نیست؛ بخشی از سبک زندگی شماست.</p>
+    </div>
+    <div class="lifestyle-gallery reveal">
+      <img src="https://images.unsplash.com/photo-1567899378494-47b22a2ae96a?auto=format&fit=crop&w=800&q=80" alt="قایق تفریحی" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=600&q=80" alt="ویلای ساحلی" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=600&q=80" alt="خودرو لوکس" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=600&q=80" alt="رستوران لوکس" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=600&q=80" alt="معماری مدرن" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=1000&q=80" alt="نمای شبانه دبی" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- BRANDED -->
+<section class="section branded" id="branded">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-label">BRANDED RESIDENCES</span>
+      <h2 class="section-title">اقامتگاه‌های برندشده</h2>
+    </div>
+    <div class="branded-scroll reveal">
+      <div class="branded-item">
+        <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=600&q=80" alt="اقامتگاه‌های هتلی" loading="lazy">
+        <div class="branded-label">اقامتگاه‌های هتلی</div>
+      </div>
+      <div class="branded-item">
+        <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=600&q=80" alt="اقامتگاه‌های طراحان" loading="lazy">
+        <div class="branded-label">اقامتگاه‌های طراحان مشهور</div>
+      </div>
+      <div class="branded-item">
+        <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=600&q=80" alt="اقامتگاه‌های ساحلی" loading="lazy">
+        <div class="branded-label">اقامتگاه‌های ساحلی</div>
+      </div>
+      <div class="branded-item">
+        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=600&q=80" alt="Ultra-Prime" loading="lazy">
+        <div class="branded-label">پروژه‌های Ultra-Prime</div>
+      </div>
+      <div class="branded-item">
+        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=600&q=80" alt="مجموعه‌های خصوصی" loading="lazy">
+        <div class="branded-label">مجموعه‌های خصوصی</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section about" id="about">
+  <div class="container">
+    <div class="about-content reveal">
+      <span class="section-label">ABOUT AURELIA</span>
+      <h2 class="section-title">استانداردی جدید در املاک لوکس</h2>
+      <p>AURELIA ESTATES با ترکیب شناخت بازار امارات، دیدگاه بین‌المللی، درک عمیق از معماری و خدمات شخصی‌سازی‌شده، تجربه‌ای متفاوت از خرید و سرمایه‌گذاری در املاک ایجاد می‌کند.</p>
+      <div class="pillars">
+        <div class="pillar">
+          <div class="pillar-title">DISCRETION</div>
+          <div class="pillar-desc">محرمانگی</div>
+        </div>
+        <div class="pillar">
+          <div class="pillar-title">EXCELLENCE</div>
+          <div class="pillar-desc">برتری</div>
+        </div>
+        <div class="pillar">
+          <div class="pillar-title">PERSONALIZATION</div>
+          <div class="pillar-desc">خدمات شخصی‌سازی‌شده</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- JOURNEY -->
+<section class="section journey" id="journey">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-label">THE AURELIA JOURNEY</span>
+      <h2 class="section-title">تجربه مشتری</h2>
+    </div>
+    <div class="timeline">
+      <div class="timeline-item reveal">
+        <div class="timeline-num">01</div>
+        <div class="timeline-content">
+          <h4>DISCOVER</h4>
+          <p>شناخت دقیق نیازها، سبک زندگی و اهداف مشتری.</p>
+        </div>
+      </div>
+      <div class="timeline-item reveal">
+        <div class="timeline-num">02</div>
+        <div class="timeline-content">
+          <h4>CURATE</h4>
+          <p>انتخاب املاک متناسب با نیاز و سلیقه مشتری.</p>
+        </div>
+      </div>
+      <div class="timeline-item reveal">
+        <div class="timeline-num">03</div>
+        <div class="timeline-content">
+          <h4>PRIVATE VIEWING</h4>
+          <p>بازدیدهای خصوصی و اختصاصی از املاک منتخب.</p>
+        </div>
+      </div>
+      <div class="timeline-item reveal">
+        <div class="timeline-num">04</div>
+        <div class="timeline-content">
+          <h4>ACQUIRE</h4>
+          <p>همراهی کامل در مسیر خرید و معامله.</p>
+        </div>
+      </div>
+      <div class="timeline-item reveal">
+        <div class="timeline-num">05</div>
+        <div class="timeline-content">
+          <h4>BEYOND CLOSING</h4>
+          <p>ارائه خدمات و پشتیبانی پس از معامله.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section contact" id="contact">
+  <div class="container">
+    <div class="contact-header reveal">
+      <span class="section-label">PRIVATE CONSULTATION</span>
+      <h2 class="section-title">آدرس بعدی شما از اینجا آغاز می‌شود</h2>
+      <p class="section-subtitle" style="margin:16px auto 0">برای دریافت مجموعه‌ای اختصاصی از املاک متناسب با نیاز خود، با مشاور AURELIA ESTATES ارتباط برقرار کنید.</p>
+    </div>
+    <form class="contact-form reveal" onsubmit="handleSubmit(event)">
+      <div class="form-group">
+        <label>نام کامل</label>
+        <input type="text" name="name" required placeholder="نام و نام خانوادگی">
+      </div>
+      <div class="form-group">
+        <label>ایمیل</label>
+        <input type="email" name="email" required placeholder="email@example.com">
+      </div>
+      <div class="form-group">
+        <label>شماره تماس</label>
+        <input type="tel" name="phone" placeholder="+971 ...">
+      </div>
+      <div class="form-group">
+        <label>منطقه موردنظر</label>
+        <select name="area">
+          <option value="">انتخاب کنید</option>
+          <option>Palm Jumeirah</option>
+          <option>Emirates Hills</option>
+          <option>Downtown Dubai</option>
+          <option>Dubai Marina</option>
+          <option>Saadiyat Island</option>
+          <option>سایر</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>نوع ملک</label>
+        <select name="type">
+          <option value="">انتخاب کنید</option>
+          <option>ویلا / عمارت</option>
+          <option>پنت‌هاوس</option>
+          <option>آپارتمان ممتاز</option>
+          <option>اقامتگاه برندشده</option>
+          <option>سرمایه‌گذاری</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>بودجه</label>
+        <select name="budget">
+          <option value="">انتخاب کنید</option>
+          <option>تا AED 20M</option>
+          <option>AED 20M – 50M</option>
+          <option>AED 50M – 100M</option>
+          <option>بالای AED 100M</option>
+        </select>
+      </div>
+      <div class="form-group full">
+        <label>پیام</label>
+        <textarea name="message" placeholder="توضیحات بیشتر درباره نیازها و ترجیحات شما..."></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary">درخواست مشاوره خصوصی</button>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <div class="footer-brand">AURELIA ESTATES</div>
+        <p class="footer-tagline">«Exceptional Property. Exceptional Perspective.»</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram">Instagram</a>
+          <a href="#" aria-label="LinkedIn">LinkedIn</a>
+          <a href="#" aria-label="YouTube">YouTube</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>کاوش</h5>
+        <a href="#collection">املاک</a>
+        <a href="#destinations">مناطق</a>
+        <a href="#investment">سرمایه‌گذاری</a>
+        <a href="#about">درباره ما</a>
+      </div>
+      <div class="footer-col">
+        <h5>ارتباط</h5>
+        <a href="#contact">تماس</a>
+        <a href="#">حریم خصوصی</a>
+        <a href="#">قوانین</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2026 AURELIA ESTATES. ALL RIGHTS RESERVED.
+    </div>
+  </div>
+</footer>
+
+<script>
+// Navbar scroll
+const navbar = document.getElementById('navbar');
+window.addEventListener('scroll', () => {
+  navbar.classList.toggle('scrolled', window.scrollY > 60);
+}, { passive: true });
+
+// Parallax hero
+const heroBg = document.getElementById('heroBg');
+window.addEventListener('scroll', () => {
+  const scrolled = window.scrollY;
+  if (scrolled < window.innerHeight) {
+    heroBg.style.transform = `scale(1.05) translateY(${scrolled * 0.25}px)`;
+  }
+}, { passive: true });
+
+// Mobile menu
+const hamburger = document.getElementById('hamburger');
+const mobileMenu = document.getElementById('mobileMenu');
+hamburger.addEventListener('click', () => {
+  hamburger.classList.toggle('active');
+  mobileMenu.classList.toggle('open');
+  document.body.style.overflow = mobileMenu.classList.contains('open') ? 'hidden' : '';
+});
+function closeMenu() {
+  hamburger.classList.remove('active');
+  mobileMenu.classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+// Reveal on scroll
+const reveals = document.querySelectorAll('.reveal');
+const revealObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+    }
+  });
+}, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+reveals.forEach(el => revealObserver.observe(el));
+
+// Number counters
+const stats = document.querySelectorAll('.stat-number');
+let counted = false;
+const statsObserver = new IntersectionObserver((entries) => {
+  if (entries[0].isIntersecting && !counted) {
+    counted = true;
+    stats.forEach(stat => {
+      const target = parseFloat(stat.dataset.target);
+      const isDecimal = target % 1 !== 0;
+      const duration = 2000;
+      const start = performance.now();
+      function update(now) {
+        const progress = Math.min((now - start) / duration, 1);
+        const eased = 1 - Math.pow(1 - progress, 3);
+        const current = target * eased;
+        if (isDecimal) {
+          stat.textContent = current.toFixed(1) + 'B+';
+        } else if (target >= 100) {
+          stat.textContent = Math.floor(current) + '+';
+        } else {
+          stat.textContent = Math.floor(current) + (target === 97 ? '%' : '+');
+        }
+        if (progress < 1) requestAnimationFrame(update);
+      }
+      requestAnimationFrame(update);
+    });
+  }
+}, { threshold: 0.5 });
+if (stats.length) statsObserver.observe(stats[0].closest('.stats-row'));
+
+// Form submit
+function handleSubmit(e) {
+  e.preventDefault();
+  const btn = e.target.querySelector('button[type="submit"]');
+  const original = btn.textContent;
+  btn.textContent = 'درخواست شما ارسال شد ✓';
+  btn.style.background = '#2a5a3a';
+  btn.style.borderColor = '#2a5a3a';
+  btn.style.color = '#fff';
+  setTimeout(() => {
+    btn.textContent = original;
+    btn.style.background = '';
+    btn.style.borderColor = '';
+    btn.style.color = '';
+    e.target.reset();
+  }, 3500);
+}
+
+// Smooth anchor offset for fixed nav
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+  anchor.addEventListener('click', function(e) {
+    const id = this.getAttribute('href');
+    if (id === '#') return;
+    const target = document.querySelector(id);
+    if (target) {
+      e.preventDefault();
+      const top = target.getBoundingClientRect().top + window.scrollY - 70;
+      window.scrollTo({ top, behavior: 'smooth' });
+    }
+  });
+});
+</script>
+</body>
+</html>
